@@ -1,0 +1,19 @@
+<svg viewBox="0 0 340 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="340" height="400" fill="#FFFFFF"/>
+
+  <!-- V -->
+  <path d="M60,70 L170,270 L280,70"
+        fill="none" stroke="#0E1626" stroke-width="46"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- T, drawn on top so it overlaps the V like the sketch -->
+  <path d="M95,92 L245,92"
+        fill="none" stroke="#B4432E" stroke-width="38" stroke-linecap="round"/>
+  <path d="M170,86 L170,252"
+        fill="none" stroke="#B4432E" stroke-width="38" stroke-linecap="round"/>
+
+  <!-- Wordmark -->
+  <text x="170" y="325" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="34" font-weight="700" letter-spacing="2" fill="#0E1626">VISH TECH</text>
+  <text x="170" y="350" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="15" letter-spacing="6" fill="#B4432E">SOLUTIONS</text>
+</svg>

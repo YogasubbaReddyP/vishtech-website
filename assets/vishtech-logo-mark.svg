@@ -1,0 +1,11 @@
+<svg viewBox="0 0 340 320" xmlns="http://www.w3.org/2000/svg">
+  <!-- V -->
+  <path d="M60,90 L170,290 L280,90"
+        fill="none" stroke="#0E1626" stroke-width="46"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- T, drawn on top so it overlaps the V like the sketch -->
+  <path d="M95,112 L245,112"
+        fill="none" stroke="#B4432E" stroke-width="38" stroke-linecap="round"/>
+  <path d="M170,106 L170,272"
+        fill="none" stroke="#B4432E" stroke-width="38" stroke-linecap="round"/>
+</svg>
