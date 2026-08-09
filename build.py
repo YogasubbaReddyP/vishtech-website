@@ -101,7 +101,7 @@ HEAD_TEMPLATE = """<!DOCTYPE html>
 <html lang="en-ZA">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 {base_tag}<title>{title}</title>
 <meta name="description" content="{desc}" />
 <meta name="robots" content="{robots}" />
@@ -123,7 +123,7 @@ HEAD_TEMPLATE = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
-<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/style.css?v=20260809-mobile4" />
 {schema}
 </head>
 <body>
