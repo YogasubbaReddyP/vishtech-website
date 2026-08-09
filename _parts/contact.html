@@ -1,100 +1,53 @@
   <section class="page-hero">
     <div class="container">
       <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
-      <div class="eyebrow">GET IN TOUCH</div>
-      <h1>Tell us what you're working with.</h1>
-      <p>Fill in the form below or reach us directly — every enquiry is read by a person, not routed through a call centre.</p>
+      <div class="eyebrow light">CONTACT VISH TECH</div>
+      <h1>Let’s discuss what technology needs to do for your business.</h1>
+      <p>Tell us about the challenge, project or capability you need. Every enquiry is reviewed directly and answered within one business day.</p>
     </div>
   </section>
 
   <section class="section-light">
     <div class="container">
-
       <div class="contact-tiles">
-        <div class="contact-tile">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><path d="M2 6h20v12H2z"/></svg>
-          <div>
-            <h4>Email</h4>
-            <a href="mailto:hr@vishtechsolutions.com">hr@vishtechsolutions.com</a>
-          </div>
-        </div>
-        <div class="contact-tile">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <div>
-            <h4>Phone</h4>
-            <a href="tel:+27842143879">+27 84 214 3879</a>
-          </div>
-        </div>
-        <div class="contact-tile">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-          <div>
-            <h4>Response time</h4>
-            <p>Within one business day</p>
-          </div>
-        </div>
+        <article class="contact-tile"><div class="contact-icon" aria-hidden="true">✉</div><h4>Email</h4><a href="mailto:hr@vishtechsolutions.com">hr@vishtechsolutions.com</a></article>
+        <article class="contact-tile"><div class="contact-icon" aria-hidden="true">☎</div><h4>Phone</h4><a href="tel:+27842143879">+27 84 214 3879</a></article>
+        <article class="contact-tile"><div class="contact-icon" aria-hidden="true">⌖</div><h4>Registered office</h4><p>Unit 46 Summerfields, 45 Third Road, Halfway Gardens, Midrand, Johannesburg, Gauteng 1682</p></article>
+        <article class="contact-tile"><div class="contact-icon whatsapp" aria-hidden="true">W</div><h4>WhatsApp</h4><a href="https://wa.me/27842143879?text=Hello%20Vish%20Tech%20Solutions%2C%20I%20would%20like%20to%20discuss%20an%20IT%20requirement." target="_blank" rel="noopener noreferrer">Start a chat</a></article>
       </div>
 
-      <div class="grid-2">
+      <div class="contact-layout">
         <div>
           <div class="eyebrow">SEND AN ENQUIRY</div>
-          <h2 style="margin-top:14px;font-size:26px;">We'll get back to you within one business day.</h2>
-
+          <h2>Give us a little context and we’ll take it from there.</h2>
           <form id="enquiry-form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="company-website">
             <input type="hidden" name="form-name" value="enquiry" />
-            <p class="hp-field">
-              <label>Don't fill this out if you're human: <input name="company-website" /></label>
-            </p>
-
+            <p class="hp-field"><label>Do not fill this in: <input name="company-website" /></label></p>
             <div class="form-grid">
-              <div class="field">
-                <label for="name">Full name</label>
-                <input type="text" id="name" name="name" required />
-              </div>
-              <div class="field">
-                <label for="email">Email address</label>
-                <input type="email" id="email" name="email" required />
-              </div>
-              <div class="field">
-                <label for="phone">Phone number</label>
-                <input type="tel" id="phone" name="phone" />
-              </div>
-              <div class="field">
-                <label for="service">Service you're enquiring about</label>
-                <select id="service" name="service">
-                  <option>IT Consulting &amp; Strategy</option>
-                  <option>Cloud &amp; Infrastructure</option>
-                  <option>Software &amp; Web Development</option>
-                  <option>Cybersecurity &amp; Compliance</option>
-                  <option>Managed IT &amp; Staffing</option>
-                  <option>Data &amp; Digital Transformation</option>
-                  <option>Not sure yet</option>
-                </select>
-              </div>
-              <div class="field full">
-                <label for="message">What are you trying to solve?</label>
-                <textarea id="message" name="message" required placeholder="A few sentences on your current setup and what you need help with."></textarea>
-              </div>
+              <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" autocomplete="name" required /></div>
+              <div class="field"><label for="email">Business email</label><input type="email" id="email" name="email" autocomplete="email" required /></div>
+              <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" /></div>
+              <div class="field"><label for="service">Area of interest <span>(optional)</span></label><select id="service" name="service"><option value="" selected>Choose an area</option><option>IT Consulting &amp; Strategy</option><option>Cloud &amp; Infrastructure</option><option>Software &amp; Web Development</option><option>Cybersecurity &amp; Compliance</option><option>Managed IT &amp; Staffing</option><option>Data &amp; Digital Transformation</option><option>Not sure yet</option></select></div>
+              <div class="field full"><label for="message">What would you like to achieve?</label><textarea id="message" name="message" required placeholder="Describe your current situation, desired outcome and any important deadline."></textarea></div>
             </div>
-
-            <button type="submit" class="btn btn-primary">Send enquiry <span class="btn-arrow">→</span></button>
-            <p class="form-note">By submitting, you agree to be contacted by Vish Tech Solutions regarding your enquiry. We don't share your details with third parties.</p>
-            <div id="form-status" class="form-status" role="status"></div>
+            <p class="form-note">Submitting an enquiry is voluntary. Name, business email and message are required so we can receive and respond; phone and area of interest are optional. Without the required details, we cannot answer through this form. We process the information to take the steps you request and manage our response. Read our <a href="privacy.html">Privacy &amp; POPIA Notice</a>.</p>
+            <button type="submit" class="btn btn-primary">Send enquiry <span aria-hidden="true">→</span></button>
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
           </form>
         </div>
 
-        <div>
-          <div class="eyebrow">BEFORE YOU WRITE IN</div>
-          <h2 style="margin-top:14px;font-size:26px;">A faster reply usually includes:</h2>
+        <aside class="contact-side">
+          <div class="eyebrow light">A USEFUL FIRST MESSAGE</div>
+          <h2>Help us understand the shape of the challenge.</h2>
+          <p>The most useful enquiries usually include:</p>
           <ul class="check-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> What systems or vendors you currently use.</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Roughly how many people or devices are affected.</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Any deadline you're working against.</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> A budget range, even a rough one.</li>
+            <li>The business outcome you need to achieve.</li>
+            <li>Your current systems, platforms or service providers.</li>
+            <li>The number of users, sites or devices involved.</li>
+            <li>Any security, compliance or continuity requirements.</li>
+            <li>Your preferred timeline and an indicative budget range.</li>
           </ul>
-          <div class="divider" style="margin:28px 0;"></div>
-          <p class="team-note">Prefer to talk first? Call <a href="tel:+27842143879" style="color:var(--brass);font-weight:600;">+27 84 214 3879</a> or email <a href="mailto:hr@vishtechsolutions.com" style="color:var(--brass);font-weight:600;">hr@vishtechsolutions.com</a> directly.</p>
-        </div>
+        </aside>
       </div>
-
     </div>
   </section>
