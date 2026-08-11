@@ -3,6 +3,41 @@
 document.addEventListener('DOMContentLoaded', function () {
   var toggle = document.querySelector('.nav-toggle');
   var links = document.querySelector('.nav-links');
+  var themeToggle = document.querySelector('.theme-toggle');
+  var themeColour = document.querySelector('meta[name="theme-color"]');
+
+  function updateThemeControl(theme) {
+    if (!themeToggle) return;
+    var nextTheme = theme === 'dark' ? 'light' : 'dark';
+    var label = 'Switch to ' + nextTheme + ' mode';
+    themeToggle.setAttribute('aria-label', label);
+    themeToggle.setAttribute('title', label);
+  }
+
+  function applyTheme(theme, remember) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeColour) {
+      themeColour.setAttribute('content', theme === 'light' ? '#F6F3EB' : '#061A26');
+    }
+    updateThemeControl(theme);
+    if (remember) {
+      try { localStorage.setItem('vishtech-theme', theme); } catch (error) {}
+    }
+  }
+
+  if (themeToggle) {
+    updateThemeControl(document.documentElement.getAttribute('data-theme') || 'light');
+    themeToggle.addEventListener('click', function () {
+      var currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+      applyTheme(currentTheme === 'dark' ? 'light' : 'dark', true);
+    });
+
+    window.addEventListener('storage', function (event) {
+      if (event.key === 'vishtech-theme' && (event.newValue === 'light' || event.newValue === 'dark')) {
+        applyTheme(event.newValue, false);
+      }
+    });
+  }
 
   function closeMenu(returnFocus) {
     if (!toggle || !links) return;

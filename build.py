@@ -116,14 +116,33 @@ HEAD_TEMPLATE = """<!DOCTYPE html>
 <meta property="og:site_name" content="Vish Tech Solutions" />
 <meta property="og:locale" content="en_ZA" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#061A26" />
+<script>
+(function () {{
+  var theme = "light";
+  try {{
+    var savedTheme = localStorage.getItem("vishtech-theme");
+    if (savedTheme === "light" || savedTheme === "dark") {{
+      theme = savedTheme;
+    }} else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {{
+      theme = "dark";
+    }}
+  }} catch (error) {{}}
+  document.documentElement.setAttribute("data-theme", theme);
+  var themeColour = document.querySelector('meta[name="theme-color"]');
+  if (themeColour) {{
+    themeColour.setAttribute("content", theme === "light" ? "#F6F3EB" : "#061A26");
+  }}
+}})();
+</script>
 {canonical_tag}<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 <link rel="icon" type="image/png" sizes="128x128" href="assets/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
-<link rel="stylesheet" href="css/style.css?v=20260809-mobile4" />
+<link rel="stylesheet" href="css/style.css?v=20260811-home7" />
 {schema}
 </head>
 <body>

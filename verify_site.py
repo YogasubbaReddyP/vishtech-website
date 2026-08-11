@@ -179,6 +179,13 @@ services = page_text.get("services.html", "")
 home = page_text.get("index.html", "")
 if services.count('class="service-symbol') < 6 or home.count('class="service-symbol') < 6:
     issue("service icons", "service icons must appear on both Home and Services")
+if home.count('class="delivery-step"') != 3 or 'class="delivery-board"' not in home:
+    issue("index.html", "home hero must present the three-stage delivery model")
+if "hero-logo-wrap" in home or "orbit-card" in home:
+    issue("index.html", "retired centre-logo hero treatment is still present")
+header_part = (ROOT / "_parts" / "header.html").read_text(encoding="utf-8")
+if "Start a conversation" in header_part:
+    issue("header", "duplicate conversation call-to-action must not appear in the shared header")
 
 privacy = page_text.get("privacy.html", "")
 for required in (
@@ -189,6 +196,14 @@ for required in (
 ):
     if required.lower() not in privacy.lower():
         issue("privacy.html", f"privacy disclosure is missing: {required}")
+if "local storage" not in privacy.lower() or "light or dark mode" not in privacy.lower():
+    issue("privacy.html", "theme-preference storage disclosure is missing")
+
+if all_text.count('class="theme-toggle"') != len(ALL_PAGES):
+    issue("theme", "theme toggle must appear exactly once on every public page")
+main_js = (ROOT / "js" / "main.js").read_text(encoding="utf-8")
+if "vishtech-theme" not in main_js or "data-theme" not in main_js:
+    issue("theme", "saved light/dark theme behaviour is missing")
 
 css = (ROOT / "css" / "style.css").read_text(encoding="utf-8")
 if css.count("{") != css.count("}"):
